@@ -27,8 +27,8 @@ button.danger{color:#f3a2a6;border-color:#75444a;background:#302325}button.dange
  const byId=id=>document.getElementById(id);
  const refs=[
   {file:'01_existing_wall.jpg',title:'Existing wall',type:'Original reference',note:'Original restaurant wall from the first dashboard.'},
-  {file:'02_frameless.jpg',title:'Frameless gallery',type:'Original concept',note:'The original V2 concept: monochrome prints with a frameless arrangement.'},
-  {file:'03_framed.jpg',title:'Framed gallery',type:'Alternative concept',note:'Individual frames with a more traditional gallery appearance.'}
+  {file:'02_frameless.png',title:'Frameless gallery',type:'Original concept',note:'The original V2 concept: monochrome prints with a frameless arrangement.'},
+  {file:'03_framed.png',title:'Framed gallery',type:'Alternative concept',note:'Individual frames with a more traditional gallery appearance.'}
  ];
  const folder='layout-references/';let generation=0;
  function note(s,error=false){byId('layoutMessage').textContent=s;byId('layoutMessage').classList.toggle('error',error)}
